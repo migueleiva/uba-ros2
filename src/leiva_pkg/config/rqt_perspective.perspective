@@ -1,0 +1,41 @@
+{
+  "keys": {},
+  "groups": {
+    "mainwindow": {
+      "keys": {
+        "geometry": "@ByteArray(\\x1\\xd9\\xd0\\xcb\\0\\x3\\0\\0\\0\\0\\x2\\x80\\0\\0\\0\\0\\0\\0\\x5\\x39\\0\\0\\x3\\x1f\\0\\0\\x2\\x84\\0\\0\\0\\x1e\\0\\0\\x5\\x35\\0\\0\\x3\\x1b\\0\\0\\0\\0\\0\\0\\0\\0\\a\\x80\\0\\0\\x2\\x84\\0\\0\\0\\x1e\\0\\0\\x5\\x35\\0\\0\\x3\\x1b)",
+        "state": "@ByteArray(\\0\\0\\0\\xff\\0\\0\\0\\0\\xfd\\0\\0\\0\\x1\\0\\0\\0\\x3\\0\\0\\x2\\xb2\\0\\0\\x2\\x82\\xfc\\x1\\0\\0\\0\\x3\\xfb\\0\\0\\0\\x1a\\0T\\0o\\0p\\0i\\0c\\0M\\0o\\0n\\0i\\0t\\0o\\0r\\x1\\0\\0\\0\\0\\0\\0\\x1\\x59\\0\\0\\0\\xc8\\0\\xff\\xff\\xff\\xfb\\0\\0\\0\\x14\\0T\\0o\\0p\\0i\\0c\\0L\\0i\\0s\\0t\\x1\\0\\0\\x1\\x5d\\0\\0\\x1\\x55\\0\\0\\0\\xc8\\0\\xff\\xff\\xff\\0\\0\\x2\\xb2\\0\\0\\0\\0\\0\\0\\0\\x4\\0\\0\\0\\x4\\0\\0\\0\\x1\\0\\0\\0\\x2\\xfc\\0\\0\\0\\x1\\0\\0\\0\\x2\\0\\0\\0\\x2\\0\\0\\0\\x18\\0T\\0o\\0o\\0l\\0b\\0a\\0r\\0 \\0A\\0r\\0e\\0a\\x1\\0\\0\\0\\0\\xff\\xff\\xff\\xff\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\0\\x1c\\0T\\0o\\0o\\0l\\0b\\0a\\0r\\0 \\0A\\0r\\0e\\0a\\0 \\0\\x32\\x1\\0\\0\\x2\\xb2\\xff\\xff\\xff\\xff\\0\\0\\0\\0\\0\\0\\0\\0)"
+      },
+      "groups": {
+        "toolbar_areas": {
+          "keys": {
+            "Toolbar Area": "ToolbarArea.TopToolBarArea",
+            "Toolbar Area 2": "ToolbarArea.TopToolBarArea"
+          },
+          "groups": {}
+        }
+      }
+    },
+    "pluginmanager": {
+      "keys": {
+        "running-plugins": {
+          "plugin__rqt_topic__TopicPlugin__1": {
+            "plugin_descriptor_id": "rqt_topic/TopicPlugin",
+            "instance_id__instance_number": 1,
+            "dock_widget__dock_widget_area": "DockWidgetArea.RightDockWidgetArea",
+            "dock_widget__is_floating": false,
+            "dock_widget__main_window": true
+          },
+          "plugin__rqt_graph__RosGraph__1": {
+            "plugin_descriptor_id": "rqt_graph/RosGraph",
+            "instance_id__instance_number": 1,
+            "dock_widget__dock_widget_area": "DockWidgetArea.LeftDockWidgetArea",
+            "dock_widget__is_floating": false,
+            "dock_widget__main_window": true
+          }
+        }
+      },
+      "groups": {}
+    }
+  }
+}
